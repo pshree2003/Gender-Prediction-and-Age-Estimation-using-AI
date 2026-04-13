@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+artifacts/
+data_temp_improved/
+test_*.jpg
+verify_*.jpg
+.sixth/
+*.pt
+*.pth
+*.onnx
+*.pyc
+.DS_Store
